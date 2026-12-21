@@ -1,5 +1,5 @@
 {
-  "mis_a_jour_le": "2026-12-14",
+  "mis_a_jour_le": "2026-12-21",
   "avis": [
     {
       "id": "boamp-26-54796",
@@ -82,8 +82,20 @@
       "date_limite": null,
       "lien": "https://centraledesmarches.com/marches-publics/Puteaux-OFFICE-PUB-DE-L-HABITAT-MAIRIE-PUTEAUX-Externalisation-des-prestations-d-etat-des-lieux-du-patrimoine-de-l-Office-de-l-Habitat-de-Puteaux-O-H-P/5230989",
       "verdict": "à vérifier",
-      "statut": "page illisible le 14/12/2026 — date de publication et date limite inconnues ; à revérifier au prochain passage",
+      "statut": "page toujours illisible le 14/12 et le 21/12/2026 — dates inconnues, à ouvrir à la main si besoin",
       "vu_le": "2026-12-14"
+    },
+    {
+      "id": "boamp-26-94412",
+      "acheteur": "Ministère des Armées — Antilles (acheteur à confirmer)",
+      "objet": "États des lieux et contrôle du mobilier des logements des FAA Antilles et du RSMA Martinique",
+      "zone": "Martinique",
+      "montant": "inconnu",
+      "date_limite": null,
+      "lien": "https://www.mon-ao.com/prestations-de-services/80309-etats-des-lieux-et-controle-du-mobilier-des-logements-des-faa-antilles-et-du-rsm",
+      "verdict": "on passe",
+      "statut": "page illisible le 21/12/2026 : on ne sait pas si c'est une relance ou le résultat de l'avis 26-55176. Hors de nos zones dans les deux cas.",
+      "vu_le": "2026-12-21"
     }
   ]
 }
