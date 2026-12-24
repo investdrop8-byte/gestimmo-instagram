@@ -1,0 +1,359 @@
+[
+ {
+  "date": "2026-12-28",
+  "post": {
+   "gabarit": "liste",
+   "kicker": "Avant les sorties de janvier",
+   "titre": [
+    "Ton état des lieux",
+    "est-il complet ?"
+   ],
+   "sous_titre": "Ce que le texte demande.",
+   "points": [
+    [
+     "Entrée ou sortie, et la date",
+     "Le type et le jour, tout en haut."
+    ],
+    [
+     "Le logement et les parties",
+     "Adresse, noms, domicile du bailleur."
+    ],
+    [
+     "Les compteurs",
+     "Eau, électricité, gaz : les index."
+    ],
+    [
+     "Les clés",
+     "Chacune, et ce qu'elle ouvre."
+    ],
+    [
+     "Pièces, puis signatures",
+     "Sols, murs, plafonds, équipements."
+    ]
+   ],
+   "source": "Décret n° 2016-382 du 30 mars 2016, article 2.",
+   "cta": "EDLYA te guide, case par case.",
+   "titre_planning": "Ton état des lieux est-il complet ?",
+   "alt": "Ce que doit contenir un état des lieux selon le décret du 30 mars 2016 : entrée ou sortie et la date, le logement et les parties, les relevés des compteurs, les clés, la description de chaque pièce et les signatures. Barnaby, le lion d'EDLYA, à côté.",
+   "caption": "Janvier arrive, et avec lui les sorties. Ton état des lieux coche-t-il toutes les cases ?\n\nLe décret du 30 mars 2016 fixe ce qu'il doit contenir :\n1. Le type (entrée ou sortie) et la date.\n2. L'adresse du logement, le nom des parties et le domicile du bailleur.\n3. Les relevés des compteurs d'eau et d'énergie.\n4. Le détail des clés, et ce qu'elles ouvrent.\n5. Pour chaque pièce : l'état des sols, des murs, des plafonds et des équipements. Puis les signatures.\n\nUne case vide aujourd'hui, c'est une discussion demain.\n\n👉 1er état des lieux offert : lien en bio\n\n#etatdeslieux #proprietairebailleur #gestionlocative #immobilier #edlya"
+  },
+  "story": {
+   "kicker": "Avant les sorties de janvier",
+   "titre": [
+    "Dans ton dernier",
+    "état des lieux,",
+    "il manquait quoi ?"
+   ],
+   "question": "Sois honnête, personne ne le saura.",
+   "choix": [
+    "Un compteur",
+    "Une clé",
+    "Rien du tout"
+   ],
+   "alt": "Story : dans ton dernier état des lieux, il manquait quoi ? Un compteur, une clé ou rien du tout. Réponds en message."
+  }
+ },
+ {
+  "date": "2026-12-29",
+  "post": {
+   "gabarit": "liste",
+   "kicker": "Nouveau guide",
+   "titre": [
+    "Tes photos",
+    "valent-elles preuve ?"
+   ],
+   "sous_titre": "Ce qu'il faut savoir.",
+   "points": [
+    [
+     "Pas obligatoires",
+     "Mais le texte prévoit des « images »."
+    ],
+    [
+     "Dans le document signé",
+     "C'est là qu'elles pèsent le plus."
+    ],
+    [
+     "Une vue large, puis le détail",
+     "Avec un stylo à côté, pour la taille."
+    ],
+    [
+     "Mêmes cadrages à la sortie",
+     "La différence saute aux yeux."
+    ]
+   ],
+   "source": "Décret du 30 mars 2016, article 2. Le guide complet est sur edlya.fr.",
+   "cta": "Le guide complet sur edlya.fr",
+   "titre_planning": "Tes photos valent-elles preuve ?",
+   "alt": "Les photos d'état des lieux : pas obligatoires mais prévues par le décret, plus solides dans le document signé, une vue large puis le détail, les mêmes cadrages à la sortie. Barnaby, le lion d'EDLYA, à côté.",
+   "caption": "Tes photos d'état des lieux, elles valent quoi le jour où ça coince ?\n\n📸 Elles ne sont pas obligatoires, mais le décret du 30 mars 2016 prévoit que l'état des lieux peut être « illustré d'images ».\n✍️ Elles pèsent le plus quand elles font partie du document signé par les deux parties.\n🔎 Une vue large de chaque pièce, puis un gros plan de chaque défaut, avec un objet à côté pour la taille.\n🔁 À la sortie, refais les mêmes cadrages qu'à l'entrée : la comparaison se fait d'un coup d'œil.\n\nToutes les règles et la méthode pièce par pièce sont dans notre nouveau guide sur edlya.fr.\n\n👉 1er état des lieux offert : lien en bio\n\n#etatdeslieux #photos #proprietairebailleur #locataire #edlya"
+  },
+  "story": {
+   "kicker": "Photos et preuve",
+   "titre": [
+    "Tes photos",
+    "d'état des lieux,",
+    "tu les ranges où ?"
+   ],
+   "question": "Celles de ton dernier état des lieux.",
+   "choix": [
+    "Dans l'appli",
+    "Dans mon téléphone",
+    "Aucune idée"
+   ],
+   "alt": "Story : tes photos d'état des lieux, tu les ranges où ? Dans l'appli, dans mon téléphone, ou aucune idée. Réponds en message."
+  }
+ },
+ {
+  "date": "2026-12-30",
+  "post": {
+   "gabarit": "liste",
+   "kicker": "Colocation",
+   "titre": [
+    "Un colocataire",
+    "s'en va ?"
+   ],
+   "sous_titre": "Avec un bail unique, 4 choses à savoir.",
+   "points": [
+    [
+     "Pas d'EDL de sortie",
+     "Le logement reste loué aux autres."
+    ],
+    [
+     "Le dépôt reste en place",
+     "Il est rendu quand tous sont partis."
+    ],
+    [
+     "Solidaire 6 mois au plus",
+     "Après son préavis, avec une clause."
+    ],
+    [
+     "Une photo quand même",
+     "Sa chambre et les pièces communes."
+    ]
+   ],
+   "source": "Sources : Justice.fr, la colocation ; Service-Public, dépôt de garantie.",
+   "cta": "Un nouveau arrive ? Un avenant.",
+   "titre_planning": "Un colocataire s'en va ?",
+   "alt": "Départ d'un colocataire avec un bail unique : pas d'état des lieux de sortie, dépôt de garantie rendu quand tous sont partis, solidarité de 6 mois au plus avec une clause, un point photo conseillé. Barnaby, le lion d'EDLYA, à côté.",
+   "caption": "Janvier, c'est aussi la saison des départs en colocation. Un colocataire s'en va, et maintenant ?\n\nAvec un bail unique :\n1. Pas d'état des lieux de sortie prévu : le logement reste loué aux autres.\n2. Le dépôt de garantie n'est pas rendu à celui qui part : il l'est quand tous les colocataires ont quitté le logement. Le sortant s'arrange avec ceux qui restent.\n3. Avec une clause de solidarité, il reste engagé jusqu'à 6 mois après la fin de son préavis, sauf si un nouveau colocataire le remplace avant.\n4. Même sans obligation, un point photo daté de sa chambre et des pièces communes évite bien des discussions.\n\nUn nouveau colocataire arrive ? Il peut demander un avenant à l'état des lieux d'entrée.\n\n👉 1er état des lieux offert : lien en bio\n\n#colocation #etatdeslieux #proprietairebailleur #gestionlocative #edlya"
+  },
+  "story": {
+   "kicker": "Colocation",
+   "titre": [
+    "Une coloc",
+    "chez toi,",
+    "c'est oui ?"
+   ],
+   "question": "Tu loues déjà en colocation ?",
+   "choix": [
+    "Oui",
+    "Non",
+    "J'y pense"
+   ],
+   "alt": "Story : une colocation chez toi, c'est oui ? Oui, non ou j'y pense. Réponds en message."
+  }
+ },
+ {
+  "date": "2026-12-31",
+  "post": {
+   "gabarit": "liste",
+   "kicker": "Réveillon",
+   "titre": [
+    "Tes résolutions",
+    "de bailleur 2027"
+   ],
+   "sous_titre": "Les 5 qui évitent les ennuis.",
+   "points": [
+    [
+     "Des photos à chaque entrée",
+     "Datées, pièce par pièce."
+    ],
+    [
+     "Tous les compteurs relevés",
+     "Eau, électricité, gaz."
+    ],
+    [
+     "Chaque clé notée",
+     "Et ce qu'elle ouvre."
+    ],
+    [
+     "Le dépôt rendu à temps",
+     "1 mois si tout est conforme, 2 sinon."
+    ],
+    [
+     "Les EDL gardés 3 ans",
+     "Le délai pour agir sur le bail."
+    ]
+   ],
+   "source": "Loi du 6 juillet 1989, articles 7-1 et 22.",
+   "cta": "On attaque 2027 du bon pied ?",
+   "titre_planning": "Tes résolutions de bailleur 2027",
+   "alt": "Les 5 résolutions du bailleur pour 2027 : des photos à chaque entrée, tous les compteurs relevés, chaque clé notée, le dépôt de garantie rendu à temps, les états des lieux gardés 3 ans. Barnaby, le lion d'EDLYA, à côté.",
+   "caption": "Dernier jour de l'année : place aux résolutions. Pas celles du sport, celles qui évitent vraiment les ennuis.\n\n1. Des photos datées à chaque état des lieux d'entrée, pièce par pièce.\n2. Tous les compteurs relevés : eau, électricité, gaz.\n3. Chaque clé notée, avec ce qu'elle ouvre.\n4. Le dépôt de garantie rendu à temps : 1 mois après la remise des clés si la sortie est conforme à l'entrée, 2 mois sinon (article 22).\n5. Les états des lieux gardés au moins 3 ans : les actions liées au bail se prescrivent par 3 ans (article 7-1).\n\nTu tiens laquelle en premier ? Dis-le en commentaire.\n\nBon réveillon de la part de toute l'équipe !\n\n👉 1er état des lieux offert : lien en bio\n\n#bonnesresolutions #etatdeslieux #proprietairebailleur #nouvelan #edlya"
+  },
+  "story": {
+   "kicker": "Réveillon",
+   "titre": [
+    "Ta résolution",
+    "de bailleur",
+    "pour 2027 ?"
+   ],
+   "question": "Une seule, la plus utile.",
+   "choix": [
+    "Plus de photos",
+    "Rendre à temps",
+    "Tout ranger"
+   ],
+   "alt": "Story : ta résolution de bailleur pour 2027 ? Plus de photos, rendre le dépôt à temps, ou tout ranger. Réponds en message."
+  }
+ },
+ {
+  "date": "2027-01-01",
+  "post": {
+   "gabarit": "liste",
+   "kicker": "Bonne année",
+   "titre": [
+    "2026 rend",
+    "les clés"
+   ],
+   "sous_titre": "L'état des lieux de sortie de l'année.",
+   "points": [
+    [
+     "Confettis",
+     "Partout. Usure normale ?"
+    ],
+    [
+     "Bonnes résolutions",
+     "Neuves. Jamais servies."
+    ],
+    [
+     "Agenda 2026",
+     "Plein. À garder 3 ans."
+    ],
+    [
+     "Clés",
+     "Remises à 2027, en main propre."
+    ]
+   ],
+   "cta": "Bonne année de la part de Barnaby !",
+   "titre_planning": "2026 rend les clés",
+   "alt": "Bonne année : l'état des lieux de sortie de 2026, avec des confettis partout, des bonnes résolutions jamais servies, un agenda plein à garder 3 ans et les clés remises à 2027. Barnaby, le lion d'EDLYA, sourit.",
+   "caption": "2026 a rendu les clés cette nuit. On a fait l'état des lieux de sortie.\n\n🎉 Confettis : partout. Usure normale ?\n📝 Bonnes résolutions : neuves, jamais servies.\n📒 Agenda 2026 : plein. À garder 3 ans, comme tes états des lieux.\n🔑 Clés : remises à 2027, en main propre.\n\nToute l'équipe EDLYA te souhaite une très belle année 2027 : des locataires ponctuels, des sorties sans surprise et des dépôts rendus à l'heure.\n\n👉 1er état des lieux offert : lien en bio\n\n#bonneannee #2027 #etatdeslieux #proprietairebailleur #edlya"
+  },
+  "story": {
+   "kicker": "Bonne année",
+   "titre": [
+    "Ton premier",
+    "état des lieux",
+    "de 2027 ?"
+   ],
+   "question": "Il est prévu pour quand ?",
+   "choix": [
+    "Cette semaine",
+    "Ce mois-ci",
+    "Pas encore"
+   ],
+   "alt": "Story : ton premier état des lieux de 2027, il est prévu pour quand ? Cette semaine, ce mois-ci ou pas encore. Réponds en message."
+  }
+ },
+ {
+  "date": "2027-01-02",
+  "post": {
+   "gabarit": "liste",
+   "kicker": "Les annexes",
+   "titre": [
+    "Et la cave ?",
+    "Et le parking ?"
+   ],
+   "sous_titre": "Eux aussi ont leur état des lieux.",
+   "points": [
+    [
+     "Loués avec le logement",
+     "Dans le même état des lieux."
+    ],
+    [
+     "Loués seuls",
+     "Aucun texte ne l'impose, mais c'est conseillé."
+    ],
+    [
+     "Les accès",
+     "Clé, bip, badge du portail."
+    ],
+    [
+     "Une photo de chaque mur",
+     "Et du sol, taches d'huile comprises."
+    ]
+   ],
+   "source": "Garage loué seul : la loi du 6 juillet 1989 ne s'applique pas, le contrat décide.",
+   "cta": "La cave, on y pense à l'entrée.",
+   "titre_planning": "Et la cave ? Et le parking ?",
+   "alt": "L'état des lieux des annexes : cave et parking loués avec le logement dans le même état des lieux, loués seuls il est conseillé, noter les accès et photographier chaque mur et le sol. Barnaby, le lion d'EDLYA, à côté.",
+   "caption": "La cave au 2e sous-sol, le parking, le box : à la sortie, on les oublie souvent. Et c'est là que les surprises attendent.\n\n1. Loués avec le logement, ils font partie du même état des lieux.\n2. Loués seuls, aucun texte n'impose d'état des lieux, mais il est fortement conseillé.\n3. Note tous les accès : clé, bip, badge du portail.\n4. Une photo de chaque mur et du sol, taches d'huile comprises.\n\nBon à savoir : pour un garage ou un parking loué seul, la loi du 6 juillet 1989 ne s'applique pas. C'est le contrat qui fixe le dépôt de garantie et sa restitution.\n\n👉 1er état des lieux offert : lien en bio\n\n#etatdeslieux #parking #cave #proprietairebailleur #edlya"
+  },
+  "story": {
+   "kicker": "Les annexes",
+   "titre": [
+    "La cave,",
+    "tu y penses",
+    "à la sortie ?"
+   ],
+   "question": "Et le parking, et le box.",
+   "choix": [
+    "Toujours",
+    "Parfois",
+    "Jamais"
+   ],
+   "alt": "Story : la cave, tu y penses à la sortie ? Toujours, parfois ou jamais. Réponds en message."
+  }
+ },
+ {
+  "date": "2027-01-03",
+  "post": {
+   "gabarit": "quiz",
+   "barnaby": false,
+   "kicker": "Le quiz du dimanche",
+   "titre": [
+    "Vrai ou faux ?",
+    "Spécial nouvelle année"
+   ],
+   "quiz": [
+    [
+     "Le locataire a 10 jours pour faire compléter l'état des lieux d'entrée.",
+     "VRAI"
+    ],
+    [
+     "Sans photo, un état des lieux n'est pas valable.",
+     "FAUX"
+    ],
+    [
+     "En location vide, le dépôt peut atteindre 2 mois de loyer.",
+     "FAUX"
+    ],
+    [
+     "Le colocataire qui part ne récupère pas sa part du dépôt auprès du bailleur.",
+     "VRAI"
+    ]
+   ],
+   "source": "Sources : loi du 6 juillet 1989 (articles 3-2 et 22), décret du 30 mars 2016, Service-Public.",
+   "cta": "Ton score en commentaire ?",
+   "titre_planning": "Vrai ou faux ? Spécial nouvelle année",
+   "alt": "Quiz vrai ou faux de nouvelle année : 10 jours pour compléter l'état des lieux d'entrée (vrai), état des lieux sans photo pas valable (faux), dépôt de 2 mois en location vide (faux), colocataire sortant qui ne récupère pas sa part auprès du bailleur (vrai).",
+   "caption": "Le quiz du dimanche, spécial nouvelle année : vrai ou faux ?\n\n1. Le locataire a 10 jours pour faire compléter l'état des lieux d'entrée. VRAI (article 3-2), et le premier mois de chauffe pour le chauffage.\n2. Sans photo, un état des lieux n'est pas valable. FAUX : les photos sont possibles, pas obligatoires (décret du 30 mars 2016).\n3. En location vide, le dépôt de garantie peut atteindre 2 mois de loyer. FAUX : 1 mois hors charges au plus (article 22).\n4. Le colocataire qui part ne récupère pas sa part du dépôt auprès du bailleur. VRAI : avec un bail unique, le dépôt est rendu quand tous sont partis.\n\nTon score sur 4 en commentaire ?\n\n👉 1er état des lieux offert : lien en bio\n\n#etatdeslieux #quiz #proprietairebailleur #dimanche #edlya"
+  },
+  "story": {
+   "kicker": "Le quiz du dimanche",
+   "titre": [
+    "Ton score",
+    "sur 4",
+    "au quiz ?"
+   ],
+   "question": "4 questions pour commencer l'année, sur notre dernier post.",
+   "choix": [
+    "4/4",
+    "3/4",
+    "2/4 ou moins"
+   ],
+   "alt": "Story : ton score sur 4 au quiz du dimanche de nouvelle année ? 4 sur 4, 3 sur 4, ou 2 sur 4 ou moins. Réponds en message."
+  }
+ }
+]
